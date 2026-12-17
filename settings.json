@@ -146,7 +146,6 @@
       "autoUpdate": true
     }
   },
-  "outputStyle": "Attention-kind",
   "effortLevel": "high",
   "advisorModel": "opus",
   "tui": "default",
